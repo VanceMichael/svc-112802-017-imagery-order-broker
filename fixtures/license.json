@@ -13,5 +13,16 @@
     "allowedProjects": [
       "coast-habitat"
     ]
+  },
+  {
+    "id": "LIC-A2",
+    "className": "修订项目许可",
+    "allowedProjects": [
+      "water-map"
+    ],
+    "revises": "LIC-A",
+    "affectedCaptures": [
+      "CAP-1"
+    ]
   }
 ]

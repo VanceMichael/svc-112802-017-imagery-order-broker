@@ -8,7 +8,8 @@
       "H5"
     ],
     "maxTiles": 3,
-    "fromAt": "2026-12-09T10:00Z"
+    "fromAt": "2026-12-09T10:00Z",
+    "shareable": true
   },
   {
     "id": "PASS-b",
@@ -18,7 +19,8 @@
       "H4"
     ],
     "maxTiles": 2,
-    "fromAt": "2026-12-09T18:00Z"
+    "fromAt": "2026-12-09T18:00Z",
+    "shareable": false
   },
   {
     "id": "PASS-c",
@@ -28,6 +30,7 @@
       "H5"
     ],
     "maxTiles": 2,
-    "fromAt": "2026-12-10T08:00Z"
+    "fromAt": "2026-12-10T08:00Z",
+    "shareable": true
   }
 ]
