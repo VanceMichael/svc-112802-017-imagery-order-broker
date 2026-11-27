@@ -1,0 +1,21 @@
+[
+  {
+    "id": "DEL-19",
+    "order": "AO-5",
+    "captures": [
+      "CAP-1",
+      "CAP-3"
+    ],
+    "tile": "H3",
+    "confirmedAt": "2026-12-09T20:00:00Z"
+  },
+  {
+    "id": "DEL-20",
+    "order": "AO-6",
+    "captures": [
+      "CAP-1"
+    ],
+    "tile": "H3",
+    "confirmedAt": "2026-12-09T20:15:00Z"
+  }
+]

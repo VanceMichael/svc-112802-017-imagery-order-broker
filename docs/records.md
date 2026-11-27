@@ -10,3 +10,5 @@
 | `pass.json` | covers 列出成像方可预约的片区，channel 指成像来源，maxTiles 为总许可份额 |
 | `capture.json` | attempt 与 channel 定位订单委托，cloudBp 为来源回报中的云量，lookAngle 是观测方向编号 |
 | `license.json` | className 和 allowedProjects 标注图片可以交付的用途与项目 |
+| `delivery.json` | order 引用委托，captures 是领取者实际收到的影像行号。 |
+| `booking.json` | passRef 是合作方机会，order、tile 指预约的委托和地块，captureRef 是实际拍摄记录。 |

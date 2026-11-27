@@ -26,6 +26,7 @@
     "id": "PASS-c",
     "channel": "partner-east",
     "covers": [
+      "H3",
       "H4",
       "H5"
     ],

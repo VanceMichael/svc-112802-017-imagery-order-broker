@@ -23,6 +23,7 @@
     "revises": "LIC-A",
     "affectedCaptures": [
       "CAP-1"
-    ]
+    ],
+    "reportedAt": "2026-12-09T21:00:00Z"
   }
 ]

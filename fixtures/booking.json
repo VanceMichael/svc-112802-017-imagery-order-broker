@@ -1,0 +1,20 @@
+[
+  {
+    "id": "BK-11",
+    "passRef": "PASS-c",
+    "captureRef": null,
+    "tile": "H3",
+    "order": "AO-5",
+    "status": "待合作方确认",
+    "at": "2026-12-09T21:12:00Z"
+  },
+  {
+    "id": "BK-12",
+    "passRef": "PASS-b",
+    "captureRef": "CAP-3",
+    "tile": "H3",
+    "order": "AO-5",
+    "status": "成像完成",
+    "at": "2026-12-09T18:30:00Z"
+  }
+]
