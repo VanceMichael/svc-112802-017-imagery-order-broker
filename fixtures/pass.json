@@ -33,5 +33,16 @@
     "maxTiles": 2,
     "fromAt": "2026-12-10T08:00Z",
     "shareable": true
+  },
+  {
+    "id": "PASS-d",
+    "channel": "partner-north",
+    "covers": [
+      "H3",
+      "H4"
+    ],
+    "maxTiles": 1,
+    "fromAt": "2026-12-10T08:10:00Z",
+    "shareable": false
   }
 ]

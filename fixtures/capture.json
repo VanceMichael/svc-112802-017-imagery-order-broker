@@ -48,5 +48,15 @@
     "lookAngle": "L",
     "time": "2026-12-10T08:02:00Z",
     "license": "LIC-A"
+  },
+  {
+    "id": "CAP-6",
+    "channel": "partner-north",
+    "attempt": "shot-25",
+    "tile": "H3",
+    "cloudBp": 650,
+    "lookAngle": "R",
+    "time": "2026-12-10T08:14:00Z",
+    "license": "LIC-B"
   }
 ]
