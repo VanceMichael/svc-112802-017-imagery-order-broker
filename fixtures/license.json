@@ -1,0 +1,17 @@
+[
+  {
+    "id": "LIC-A",
+    "className": "共享许可",
+    "allowedProjects": [
+      "coast-habitat",
+      "water-map"
+    ]
+  },
+  {
+    "id": "LIC-B",
+    "className": "项目许可",
+    "allowedProjects": [
+      "coast-habitat"
+    ]
+  }
+]

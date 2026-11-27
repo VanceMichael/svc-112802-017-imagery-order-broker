@@ -1,0 +1,24 @@
+[
+  {
+    "id": "AO-5",
+    "project": "coast-habitat",
+    "tiles": [
+      "H3",
+      "H4"
+    ],
+    "stereoPair": true,
+    "deliveryBefore": "2026-12-10T09:00Z",
+    "maxCloudBp": 1800
+  },
+  {
+    "id": "AO-6",
+    "project": "water-map",
+    "tiles": [
+      "H4",
+      "H5"
+    ],
+    "stereoPair": false,
+    "deliveryBefore": "2026-12-10T12:00Z",
+    "maxCloudBp": 2100
+  }
+]

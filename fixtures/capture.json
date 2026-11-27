@@ -1,0 +1,42 @@
+[
+  {
+    "id": "CAP-1",
+    "channel": "partner-east",
+    "attempt": "shot-17",
+    "tile": "H3",
+    "cloudBp": 700,
+    "lookAngle": "L",
+    "time": "2026-12-09T10:03Z",
+    "license": "LIC-A"
+  },
+  {
+    "id": "CAP-2",
+    "channel": "partner-east",
+    "attempt": "shot-17",
+    "tile": "H4",
+    "cloudBp": 2200,
+    "lookAngle": "R",
+    "time": "2026-12-09T10:04Z",
+    "license": "LIC-A"
+  },
+  {
+    "id": "CAP-3",
+    "channel": "partner-north",
+    "attempt": "shot-17",
+    "tile": "H3",
+    "cloudBp": 900,
+    "lookAngle": "R",
+    "time": "2026-12-09T18:04Z",
+    "license": "LIC-B"
+  },
+  {
+    "id": "CAP-4",
+    "channel": "partner-east",
+    "attempt": "shot-21",
+    "tile": "H4",
+    "cloudBp": 800,
+    "lookAngle": "L",
+    "time": "2026-12-10T08:05Z",
+    "license": "LIC-A"
+  }
+]

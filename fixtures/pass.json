@@ -1,0 +1,33 @@
+[
+  {
+    "id": "PASS-a",
+    "channel": "partner-east",
+    "covers": [
+      "H3",
+      "H4",
+      "H5"
+    ],
+    "maxTiles": 3,
+    "fromAt": "2026-12-09T10:00Z"
+  },
+  {
+    "id": "PASS-b",
+    "channel": "partner-north",
+    "covers": [
+      "H3",
+      "H4"
+    ],
+    "maxTiles": 2,
+    "fromAt": "2026-12-09T18:00Z"
+  },
+  {
+    "id": "PASS-c",
+    "channel": "partner-east",
+    "covers": [
+      "H4",
+      "H5"
+    ],
+    "maxTiles": 2,
+    "fromAt": "2026-12-10T08:00Z"
+  }
+]
